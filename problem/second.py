@@ -23,9 +23,63 @@ for i in range(1,n+1):
 print(sum)
 '''
 
-n=int(input("enter numder:"))
-fact=1
-for i in range(1,n+1):
-    fact=fact*i
+# n=int(input("enter numder:"))
+# fact=1
+# for i in range(1,n+1):
+#     fact=fact*i
 
-print(fact)
+# print(fact)
+
+# n=int(input("enter"))
+
+# if n % 2==0:
+#     print("even")
+# elif n%2==1:
+#     print('odd')
+# else :
+#     print("0")
+'''
+from numpy import rint
+
+
+n=int(input("enter"))
+
+for i in range(2,n+1):
+    if n<=1:
+        print("not prime")
+        
+    else:
+        for i in range(2,n+1):
+            if n%i==0:
+                print("not")
+                break
+
+            else:
+                print("prime")  
+'''
+
+# n=input("enter")
+# for i in range(len(n),0,-1):
+#     print(i,end="")
+
+
+# n=input("enter")
+
+# for i in range(0,len(n)+1):
+#     for j in range(len(n)-1,i,-1):
+#         if n[i]==n[j]:
+#             print("palindrome")
+#             break
+#         else:
+#             print("not palindrome")
+            
+
+
+n=int(input("enter"))
+sum=0
+while n>0:
+    digit=n%10
+    sum+=digit
+    n=n//10
+
+print(sum)
