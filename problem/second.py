@@ -75,11 +75,32 @@ for i in range(2,n+1):
             
 
 
-n=int(input("enter"))
-sum=0
-while n>0:
-    digit=n%10
-    sum+=digit
-    n=n//10
+# n=int(input("enter"))
+# sum=0
+# while n>0:
+#     digit=n%10
+#     sum+=digit
+#     n=n//10
 
-print(sum)
+# print(sum)
+
+# n=int(input("enter"))
+# a=0
+# b=1
+# for i in range(0,n):
+#     print(a,end=" ")
+#     fib=a+b
+#     a=b
+#     b=fib
+    
+
+n=12
+m=18
+i=1
+j=1
+while n+1>i or m+1>j:
+    if n%i==0 and m%j==0:
+        print(i)
+        print("A",j)
+    i+=1
+    j+=1
